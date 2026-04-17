@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\entities\\sportsman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\entities\\sportsman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\entities\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\entities\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|h:\\project\\coding\\sportclub start\\sportclubstart\\sportclubstart\\dbfuncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32AB5A9B-31C0-4B1E-BC80-FAC5EF6764F1}|SportclubStart\\SportclubStart.csproj|solutionrelative:sportclubstart\\dbfuncs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBFuncs.cs",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\DBFuncs.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\DBFuncs.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\DBFuncs.cs",
+              "RelativeToolTip": "SportclubStart\\DBFuncs.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwEQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:56:05.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sportsman.cs",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Sportsman.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\Entities\\Sportsman.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Sportsman.cs",
+              "RelativeToolTip": "SportclubStart\\Entities\\Sportsman.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:43:36.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Coach.cs",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Coach.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\Entities\\Coach.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Coach.cs",
+              "RelativeToolTip": "SportclubStart\\Entities\\Coach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:43:41.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Attendance.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\Entities\\Attendance.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Entities\\Attendance.cs",
+              "RelativeToolTip": "SportclubStart\\Entities\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:43:50.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Form1.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\Form1.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Form1.cs",
+              "RelativeToolTip": "SportclubStart\\Form1.cs",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAuwG4BAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:16:29.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Form1.cs",
+              "RelativeDocumentMoniker": "SportclubStart\\Form1.cs",
+              "ToolTip": "H:\\Project\\Coding\\Sportclub Start\\SportclubStart\\SportclubStart\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportclubStart\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:42:44.3Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
